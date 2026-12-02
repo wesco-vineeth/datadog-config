@@ -1,0 +1,6 @@
+init_config:
+
+instances:
+  - name: Test HTTP Check yok
+    url: https://example.com
+    timeout: 30s
