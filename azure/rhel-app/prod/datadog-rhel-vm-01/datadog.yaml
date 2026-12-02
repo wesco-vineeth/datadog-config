@@ -3,7 +3,7 @@
 ## Basic Configuration ##
 #########################
 
-api_key: ${DATADOG_API_KEY_testing-2}
+api_key: ${DATADOG_API_KEY_TESTING1}
 
 site: us3.datadoghq.com
 
